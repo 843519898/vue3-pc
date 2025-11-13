@@ -1,0 +1,132 @@
+@use 'conf';
+
+$level-0-bg-color: #1c1d21; // 底层 抽屉 背景色
+$level-1-bg-color: #252528; // 卡片 背景色
+$level-2-bg-color: #2e2e31; // 弹层、按钮 背景色
+$level-3-bg-color: #3c3b3f; // 弹层内部组件、暗一级的组件 背景色
+$shadow-color: #39393c;
+$dark-text-color: #70707c;
+$text-color: #7f7f7f;
+$middle-text-color: #d0d0da;
+$light-text-color: #fff;
+$cover-primay-color: #f0fffa;
+$primar-hover-color: #77e6ca;
+
+:root {
+  // 火狐滚动条设置
+  scrollbar-width: thin;
+  scrollbar-color: #60709e transparent;
+
+  // 默认主题颜色设置
+  --floor-bg-color: #{$level-0-bg-color}; // 底层、抽屉背景颜色
+  --header-bg-color: #{$level-0-bg-color}; // 头部菜单背景色
+  --bg-color: #{$level-1-bg-color}; // 卡片背景颜色
+  --bg-inner-color: #{$level-2-bg-color}; // 卡片内嵌区域背景颜色
+  --shadow-color: #{$shadow-color}; // 阴影颜色
+  --popover-bg-color: #{$level-1-bg-color}; // 弹出层背景色
+  --dark-text-color: #{$dark-text-color};
+  --text-color: #{$text-color}; // 文字主颜色
+  --middle-text-color: #{$middle-text-color}; // 文字色
+  --light-text-color: #{$light-text-color}; // 文字主颜色高亮
+  --title-color: #fff; // 一级标题颜色
+  --primary-color: #{conf.$primary-color}; // 蝉管家主色
+  --primary-text-hover-color: #{$primar-hover-color};
+  --secondary-color: #{conf.$primary-color}; // 次色
+  --cover-primary-color: #{$cover-primay-color}; // 覆盖微背景色
+  --legend-bg-color: #{$level-2-bg-color}; // 图例背景色
+  --legend-text-color: #{$middle-text-color}; // 图例文字色
+  --button-dark-background-color: #{$level-2-bg-color}; // 按钮背景色
+  --button-background-color: #{$level-1-bg-color}; // 按钮背景色
+  --button-border-color: #5a5a5a;
+  --progress-background-color: #3d3d45; // 进度条背景色
+  --button-primary-background: var(--primary-color);
+  --button-primary-text: #222;
+  --button-primary-background-hover: #20eca4;
+  --button-primary-background-active: #20eca4;
+  --button-primary-disabled-color: #{$text-color};
+  --button-primary-disabled-background: #39117a;
+  --button-primary-loading-background: #bb90f8;
+  --button-default-color: var(--light-text-color);
+  --button-default-color-hover: var(--primary-color);
+  --button-default-color-active: var(--primary-color);
+  --button-default-background: #343337;
+  --button-default-background-hover: #403f43;
+  --button-default-background-active: #403f43;
+  --button-default-disabled-color: var(--button-border-color);
+  --button-default-disabled-background: #25252c;
+  --button-default-loading-background: #5b5b65;
+  --box-border-color: #4a4a59; // radio、checkbox边框色
+  --box-disabled-checked-background: #2f1c80;
+  --box-disabled-checked-color: #808080;
+  --iuput-inner-color: #fff;
+  --loading-mask-background: rgb(0 0 0 / 30%);
+}
+// 白色主题配置
+$light--primary: conf.$light-theme-primary-color;
+$light--bg-color: #fff;
+$light--shadow-color: #e5e6eb;
+$light-level-1-bg-color: #f7f8fa; // 卡片 背景色
+$light--level-2-bg-color: #e5e6eb; // 弹层、按钮 背景色
+$light--level-3-bg-color: #f2f3f5; // // 弹层内部组件、暗一级的组件 背景色
+$light-dark-text-color: #222;
+$light--text-color: #666;
+$light-middle-text-color: #999;
+$light-light-text-color: #999;
+$button-background-color: #f2f3f5;
+
+/* light主题 */
+:root[theme='light'] {
+  // 火狐滚动条设置
+  scrollbar-width: thin;
+  scrollbar-color: #cacdd3 transparent;
+
+  // 主题颜色设置
+  --primary-color: #{$light--primary}; // 蝉管家主色
+  --floor-bg-color: #f9f9f9; // 底层、抽屉背景颜色
+  --header-bg-color: #{$light--bg-color}; // 头部菜单背景色
+  --bg-color: #{$light--bg-color};
+  --bg-inner-color: #{$light-level-1-bg-color}; // 卡片内嵌区域背景颜色
+  --shadow-color: #{$light--shadow-color};
+  --popover-bg-color: #{$light--bg-color}; // 弹出层背景色
+  --dark-text-color: #{$light-dark-text-color};
+  --text-color: #{$light-text-color}; // 文字主颜色
+  --middle-text-color: #{$light-middle-text-color}; // 文字色
+  --light-text-color: #{$light-light-text-color}; // 文字主颜色高亮
+  --title-color: #{$light-light-text-color}; // 一级标题颜色
+  --color-primary: #fff;
+  --text-color: #{$light--text-color};
+  --title-color: #{$light-light-text-color};
+  --button-primary-text: #fff;
+  --button-primary-background: #{$light--primary};
+  // --button-primary-background-hover:#{$cover-primay-color};
+  --button-dark-background-color: #{$light-level-1-bg-color}; // 按钮背景色
+  --button-default-color: #{$light--text-color};
+  --button-default-color-hover: #{$light--primary};
+  --button-default-color-active: #{$light--primary};
+  --button-default-background: #{$light--level-2-bg-color};
+  --button-default-background-hover: #{$cover-primay-color};
+  --button-default-background-active: #{$cover-primay-color};
+  --button-border-color: transparent;
+  --button-background-color: #{$light-level-1-bg-color};
+  --box-border-color: #{$light--level-2-bg-color}; // radio、checkbox边框色
+  //--button-background-color: #{$button-background-color}; // 按钮背景色
+  --legend-bg-color: #{$light--bg-color}; // 图例背景色
+  --iuput-inner-color: #333;
+  --loading-mask-background: rgb(255 255 255 / 90%);
+}
+
+:export {
+  primaryColor: #{conf.$primary-color};
+  textColor: #{$text-color};
+  lightTextColor: #{$light-text-color};
+  axisLabelColor: #{$text-color};
+  axisLineColor: #{$level-2-bg-color};
+  legendBgColor: #{$level-2-bg-color};
+  datazoomFilterColor: #454557;
+  barLastHighlightColor: #04d7f6;
+  bgColor: #{$level-1-bg-color};
+  buttonBgColor: #{$level-2-bg-color};
+  buttonDarkBgColor: #{$level-3-bg-color};
+  radarBgColor1: #{$level-1-bg-color};
+  radarBgColor2: #{$level-2-bg-color};
+}

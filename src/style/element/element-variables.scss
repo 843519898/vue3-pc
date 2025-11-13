@@ -1,0 +1,17 @@
+/* stylelint-disable-next-line at-rule-no-unknown */
+@forward 'element-plus/theme-chalk/src/common/var.scss' with (
+  $colors: (
+    'primary': (
+      'base': #ff5628
+    )
+  ),
+  $input: (
+    'border-color': #ff5628
+  ),
+  $header: (
+    'height': 70px
+  )
+);
+
+///* 改变主题色变量 */
+//$--el-color-primary: $primary-color;

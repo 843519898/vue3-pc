@@ -1,0 +1,32 @@
+@use 'rest';
+@use 'function';
+@use 'variables.module';
+
+@font-face {
+  font-family: mcds-semibold;
+  src: url('../assets/fonts/MCDS-Semibold.ttf');
+}
+
+@font-face {
+  font-family: mcds-demibold;
+  src: url('../assets/fonts/MCDS-Demibold.ttf');
+}
+
+@font-face {
+  font-family: CDSHT-Regular;
+  src: url('../assets/fonts/CDSHT-Regular.ttf');
+}
+
+
+.mcds-semibold {
+  font-family: mcds-semibold;
+}
+
+.mcds-demibold {
+  font-family: mcds-demibold;
+}
+
+.mcds-regular {
+  font-family: CDSHT-Regular;
+}
+

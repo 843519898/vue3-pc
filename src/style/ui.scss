@@ -1,0 +1,225 @@
+// 重设
+.el-popper {
+  border: none !important;
+  min-width: unset !important;
+
+  .el-menu-item {
+    &:hover {
+      background: rgb(153 153 153 / 10%) !important;
+    }
+  }
+}
+
+// 这是重设popper的宽度，变成自适应
+.auto-width-popper {
+  width: unset !important;
+}
+
+.el-popover {
+  padding: 0 !important;
+  border-radius: 12px !important;
+
+  .el-popper__arrow {
+    display: none;
+  }
+}
+
+// el-popover中popper-class="show-icon-arrow"打开样式箭头
+.show-icon-arrow {
+  .el-popper__arrow {
+    display: unset !important;
+  }
+}
+
+// 头部菜单样式---开始
+.header-menu {
+  border-bottom: none !important;
+
+  .is-active {
+    font-weight: bold;
+  }
+
+  .el-sub-menu .el-sub-menu__icon-arrow {
+    position: relative !important;
+    top: 4px !important;
+    left: 4px !important;
+  }
+
+  .el-menu-item {
+    padding: 0 !important;
+    margin-right: 12px !important;
+    &:hover {
+      background: unset !important;
+    }
+
+    &:active {
+      background: unset !important;
+    }
+
+    &:focus {
+      background: unset !important;
+    }
+  }
+
+  .el-sub-menu__title {
+    padding: 0 !important;
+    margin-right: 20px !important;
+    margin-left: 12px !important;
+  }
+}
+
+// 头部菜单样式---结束
+
+// 隐藏popper样式使用图片
+.none-popper {
+  background: transparent !important;
+  box-shadow: unset !important;
+}
+
+.el-dialog {
+  .hide-header {
+    display: none !important;
+  }
+}
+
+[custom-class='custom-dialog'] {
+  padding: 0 !important;
+  background: unset !important;
+}
+
+[header-class='hide-header'] {
+  .el-dialog__header {
+    display: none !important;
+  }
+}
+
+// 重设el-table基础样式
+.el-table {
+  .el-table__header {
+    th {
+      background: #f2f3f5 !important;
+      color: #4e5969;
+      font-size: 12px;
+      font-weight: 400;
+    }
+  }
+}
+
+// 重设input样式
+.el-input {
+  .el-input__wrapper {
+    box-shadow: 0 0 0 1px #dcdfe6 inset !important;
+
+    &:hover {
+      box-shadow: 0 0 0 1px #ff5628 inset !important;
+    }
+
+    &.is-focus {
+      box-shadow: 0 0 0 1px #ff5628 inset !important;
+    }
+  }
+}
+
+// 这个是底部最小高度减去导航栏的高度
+.min-h-calc {
+  min-height: calc(100vh - 70px);
+}
+
+.no-padding-tooltip {
+  padding: 0 !important;
+}
+
+.ui-el-table-2 {
+  .el-table {
+    .el-table__header-wrapper {
+      th {
+        color: #828e9a;
+        background: #e7ecf1;
+      }
+    }
+
+    .el-table__row {
+      height: 70px;
+
+      td {
+        border-bottom: none;
+      }
+    }
+
+    .el-table__empty-block {
+      display: flex;
+      min-height: 300px;
+      flex-direction: column;
+      justify-content: center;
+
+      &::before {
+        display: block;
+        width: 100px;
+        height: 50px;
+        background: url('~@/assets/common/no-data.png') no-repeat;
+        background-size: 100% auto;
+        content: '';
+      }
+
+      .el-table__empty-text {
+        color: #999;
+      }
+    }
+
+    .el-table__fixed-right {
+      th.el-table__cell {
+        color: #828e9a;
+        background: #e7ecf1;
+      }
+    }
+  }
+
+  .el-table th {
+    padding: 4px 0;
+  }
+
+  .el-table .cell {
+    line-height: unset;
+  }
+
+  .el-table--enable-row-hover .el-table__body tr:hover > td {
+    background-color: #fff8f5;
+  }
+
+  .el-table::before {
+    height: 0;
+  }
+  // 表格筛选样式
+  .sort-item {
+    cursor: pointer;
+
+    &.isEmployData {
+      cursor: not-allowed;
+    }
+
+    .sort-image {
+      width: 16px;
+      height: 16px;
+      background: url('~@cdn?497f98d3995e') no-repeat center center;
+      background-size: 16px 16px;
+    }
+  }
+
+  .sort-item.active {
+    .sort-image {
+      width: 16px;
+      height: 16px;
+      background: url('~@cdn?9d67b518e756') no-repeat center center;
+      background-size: 16px 16px;
+    }
+  }
+
+  .sort-item.active.asc {
+    .sort-image {
+      width: 16px;
+      height: 16px;
+      background: url('~@cdn?c86970c264e9') no-repeat center center;
+      background-size: 16px 16px;
+    }
+  }
+}

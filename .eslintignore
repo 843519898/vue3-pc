@@ -1,0 +1,11 @@
+dist
+node_modules
+.temp_cache
+public
+*.d.ts
+coverage
+*.local
+auto-imports.d.ts
+components.d.ts
+cmm-common-lib/**
+src/router/index.js

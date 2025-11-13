@@ -1,0 +1,3 @@
+[submodule "cmm-common-lib"]
+	path = cmm-common-lib
+	url = git@git.cds8.cn:company-open/frontend/cmm-common-lib.git
